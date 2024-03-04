@@ -14,7 +14,7 @@ The <b>Railway Editor</b> allows you to add, remove, and edit the paths that tra
 3. [Importing into RDR2](#importing)
 
 ## Setup <a name="setup"/>
-The Railroad Editor operates on individual files that must be extracted from `common.rpf`. This can be accomplished with any RPF tool that can extract files decrypted and uncompressed.
+The Railroad Editor operates on individual files that must be extracted from `common_0.rpf`. This can be accomplished with any RPF tool that can extract files decrypted and uncompressed.
 
 Extract the following files into a folder:
 ```
