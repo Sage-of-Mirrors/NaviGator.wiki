@@ -1,0 +1,1 @@
+Welcome to the NaviGator wiki! This wiki documents how to set up and use NaviGator effectively.
