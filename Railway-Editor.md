@@ -4,7 +4,7 @@
 
 The <b>Railway Editor</b> allows you to add, remove, and edit the paths that trains can travel along. This does not include the visuals, e.g. track models and bridges; those must be added separately.
 
-# Table of Contents
+## Table of Contents
 1. [Setup](#setup)
 2. [Usage](#usage)
     1. [Overview](#overview)
