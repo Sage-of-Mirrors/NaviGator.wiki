@@ -7,13 +7,22 @@ The <b>Railway Editor</b> allows you to add, remove, and edit the paths that tra
 # Table of Contents
 1. [Setup](#setup)
 2. [Usage](#usage)
-    1. [Converting RDR1's Railway](#rdr1-railway)
+    1. [Overview](#overview)
+    2. [The Viewport](#viewport)
+    3. [Data Editors](#data-editors)
+    4. [Extra: Converting RDR1's Railway](#rdr1-railway)
 3. [Importing into RDR2](#importing)
 
 ## Setup <a name="setup"/>
 todo
 ## Usage <a name="usage"/>
-### Converting RDR1's Railway <a name="rdr1-railway"></a>
+### Overview <a name="overview"></a>
+todo
+### The Viewport<a name="viewport"></a>
+todo
+### Data Editors<a name="data-editors"></a>
+todo
+### Extra: Converting RDR1's Railway <a name="rdr1-railway"></a>
 todo
 ## Importing into RDR2 <a name="importing"/>
 todo
