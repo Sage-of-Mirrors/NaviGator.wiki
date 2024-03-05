@@ -81,7 +81,7 @@ mod_root
 `traintracks.xml` should go in `data/`, as should any <i>base-game</i> `*.dat` files being replaced. Any <i>new</i> `*.dat` files should be placed in `stream/`.
 
 ### traintracks.xml <a name="traintracksxml"/>
-For the game to use any new `*.dat` files you create, you will need to include it as a `<FileReplacement>` element inside a `<Resource>` block:
+For the game to use any new `*.dat` files you create, you will need to include `traintracks.xml` as a `<FileReplacement>` element inside a `<Resource>` block:
 ```xml
 <FileReplacement>
     <GamePath>common:/data/levels/rdr3/traintracks.xml</GamePath>
