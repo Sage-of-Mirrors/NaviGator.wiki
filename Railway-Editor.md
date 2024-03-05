@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://github.com/Sage-of-Mirrors/NaviGator/assets/6289769/4ceb7955-188f-4174-9f6a-d6a6b9f7ff2b" width="600" height="400" />
+    <img src="https://github.com/Sage-of-Mirrors/NaviGator/assets/6289769/785fea07-e627-44a4-8884-66e9eb1b1685" width="1000" height="600" />
 </p>
 
 The <b>Railway Editor</b> allows you to add, remove, and edit the paths that trains can travel along. This does not include the visuals, e.g. track models and bridges; those must be added separately.
