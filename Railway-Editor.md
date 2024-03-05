@@ -63,13 +63,18 @@ todo
 ### Data Editors<a name="data-editors"></a>
 todo
 ### Extra: Converting RDR1's Railroad <a name="rdr1-railroad"></a>
-NaviGator's Railroad Editor provides a a rough way to convert RDR1's railroad data into RDR2's format. Extract `[TODO]/swrailroad.wsi` from the Nintendo Switch version of Red Dead Redemption into a new folder; then, drag the `*.wsi` file onto the app window. This will output several `*.dat` files alongside a `traintracks.xml`. You may open this XML file like RDR2's native railroad data, but note the following:
+NaviGator's Railroad Editor provides a a rough way to convert RDR1's railroad data into RDR2's format. Extract `redemption/territory_swall/swrailroad.rpf/swrailroad/swrailroad/swrailroad.wsi` from the Nintendo Switch version of Red Dead Redemption into a new folder; then, drag the `*.wsi` file onto the app window. This will output several `*.dat` files alongside a `traintracks.xml`. You may open this XML file like RDR2's native railroad data, but note the following:
 * There are no junctions or stations defined in the RDR1 data, so the converted RDR2 data does not have them either; tracks will not automatically link together.
 * The railroad points from RDR1 have been shifted to match their RDR2 counterparts. However, the sections that RDR2 lacks, the Great Plains and Mexico, do not touch the ground in many places. These tracks must be modified manually to fit RDR2's version of the terrain.
+
 ## Importing into RDR2 <a name="importing"/>
+
 Once you've made your railroad edits and saved them, you can import them into the game using either Lenny's Mod Loader (LML) or RedM.
+
 ### Lenny's Mod Loader (LML) <a name="lml"/>
+
 While it is not required, it is suggested that mods updating the railroad should follow this folder structure:
+
 ```
 mod_root
 |--data
@@ -78,17 +83,22 @@ mod_root
 |--stream
    |--[New *.dat files not in the base game]
 ```
+
 `traintracks.xml` should go in `data/`, as should any <i>base-game</i> `*.dat` files being replaced. Any <i>new</i> `*.dat` files should be placed in `stream/`.
 
 ### traintracks.xml <a name="traintracksxml"/>
+
 For the game to use any new `*.dat` files you create, you will need to include `traintracks.xml` as a `<FileReplacement>` element inside a `<Resource>` block:
+
 ```xml
 <FileReplacement>
     <GamePath>common:/data/levels/rdr3/traintracks.xml</GamePath>
     <FilePath>data/traintracks.xml</FilePath>
 </FileReplacement>
 ```
+
 <b>Additionally</b>, you <i>must</i> change the filenames of the new `*.dat` files within `traintracks.xml` itself. By default, the `*.dat` filenames are output with the base game's paths, e.g. `common:/data/levels/rdr3/trains_old_west01.dat`. This should be modified to be `addonDLC:/[mod_name]/stream/[file_name].dat`, e.g.:
+
 ```xml
 <train_track
     filename="addonDLC:/NaviGator/stream/greatplains_jnctw_rdr1.dat"
@@ -98,6 +108,7 @@ For the game to use any new `*.dat` files you create, you will need to include `
 ```
 
 ### Track *.dat Files <a name="datfiles"/>
+
 `*.dat` files being overridden from the base game can be replaced via the `<FileReplacement>` element:
 ```xml
 <FileReplacement>
@@ -107,8 +118,10 @@ For the game to use any new `*.dat` files you create, you will need to include `
 ```
 
 If you are adding any new `*.dat` files, you can simply add the `<StreamingFiles>` element to your `<Resource>`:
+
 ```xml
 <StreamingFiles>stream</StreamingFiles>
 ```
+
 ### RedM <a name="redm"/>
 todo
