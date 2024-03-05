@@ -5,6 +5,7 @@
 The <b>Railway Editor</b> allows you to add, remove, and edit the paths that trains can travel along. This does not include the visuals, e.g. track models and bridges; those must be added separately.
 
 ## Table of Contents
+
 1. [Setup](#setup)
 2. [Usage](#usage)
     1. [Overview](#overview)
@@ -18,9 +19,11 @@ The <b>Railway Editor</b> allows you to add, remove, and edit the paths that tra
     2. [RedM](#redm)
 
 ## Setup <a name="setup"/>
+
 The Railroad Editor operates on individual files that must be extracted from `common_0.rpf`. This can be accomplished with any RPF tool that can extract files decrypted and uncompressed.
 
 Extract the following files into a new folder:
+
 ```
 common:/data/levels/rdr3/trains2.dat
 common:/data/levels/rdr3/trains1.dat
@@ -52,18 +55,32 @@ common:/data/levels/rdr3/trolley_intersection3.dat
 common:/data/levels/rdr3/trolley_intersection5.dat
 common:/data/levels/rdr3/traintracks.xml
 ```
+
 Note that the `*.dat` files and `traintracks.xml` <i>must</i> be placed in the same folder together.
 
 When that's done, you can load the railroad data by either dragging `traintracks.xml` onto the app window, or opening the XML file via `File -> Open`. If any of the `*.dat` files are missing, a popup will open to warn you; if this happens, ensure that you have extracted all of the required files and try opening the XML file again.
+
 ## Usage <a name="usage"/>
+
 ### Overview <a name="overview"></a>
 todo
+
 ### The Viewport<a name="viewport"></a>
 todo
+
 ### Data Editors<a name="data-editors"></a>
 todo
+
 ### Extra: Converting RDR1's Railroad <a name="rdr1-railroad"></a>
-NaviGator's Railroad Editor provides a a rough way to convert RDR1's railroad data into RDR2's format. Extract `redemption/territory_swall/swrailroad.rpf/swrailroad/swrailroad/swrailroad.wsi` from the Nintendo Switch version of Red Dead Redemption into a new folder; then, drag the `*.wsi` file onto the app window. This will output several `*.dat` files alongside a `traintracks.xml`. You may open this XML file like RDR2's native railroad data, but note the following:
+
+NaviGator's Railroad Editor provides a a rough way to convert RDR1's railroad data into RDR2's format. Extract
+
+```
+redemption/territory_swall/swrailroad.rpf/swrailroad/swrailroad/swrailroad.wsi
+```
+
+from the Nintendo Switch version of Red Dead Redemption into a new folder; then, drag the `*.wsi` file onto the app window. This will output several `*.dat` files alongside a `traintracks.xml`. You may open this XML file like RDR2's native railroad data, but note the following:
+
 * There are no junctions or stations defined in the RDR1 data, so the converted RDR2 data does not have them either; tracks will not automatically link together.
 * The railroad points from RDR1 have been shifted to match their RDR2 counterparts. However, RDR2 lacks track sections that exist in RDR1, which would be the tracks in the Great Plains and Mexico. The tracks in these areas do not touch the ground or line up properly, so they must be modified manually to fit RDR2's version of the terrain.
 
