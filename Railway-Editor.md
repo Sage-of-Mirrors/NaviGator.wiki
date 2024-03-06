@@ -10,8 +10,9 @@ The <b>Railway Editor</b> allows you to add, remove, and edit the paths that tra
 2. [Usage](#usage)
     1. [Overview](#overview)
     2. [The Viewport](#viewport)
-    3. [Data Editors](#data-editors)
-    4. [Extra: Converting RDR1's Railroad](#rdr1-railroad)
+    3. [Scene Hierarchy](#hierarchy)
+    4. [Data Editors](#data-editors)
+    5. [Extra: Converting RDR1's Railroad](#rdr1-railroad)
 3. [Importing into RDR2](#importing)
     1. [Lenny's Mod Loader (LML)](#lml)
         1. [traintracks.xml](#traintracksxml)
@@ -63,13 +64,42 @@ When that's done, you can load the railroad data by either dragging `traintracks
 ## Usage <a name="usage"/>
 
 ### Overview <a name="overview"></a>
-todo
+The Railroad Editor is composed of three components: the viewport, on the right; the scene hierarchy, on the top left; and the data editors, on the bottom left.
 
 ### The Viewport<a name="viewport"></a>
-todo
+The viewport allows you to interact with the loaded data in 3D. Basic controls are as follows:
 
-### Data Editors<a name="data-editors"></a>
-todo
+* <b>Right mouse button</b>: Look around
+* <b>W/A/S/D/Q/E</b>: Move forward/left/backward/right/down/up
+* <b>Left mouse button</b>: Select railroad node or handle
+    * <b>CTRL + left mouse button</b>: Select multiple railway nodes
+
+Hovering the mouse over a railroad node will cause it to turn orange; clicking on it will cause it turn red, and the translation gizmo will appear. If `Is curve?` is checked in the Node Data Editor, the left and right curve handles will also appear in pink on either side of the selected node.
+
+Click and drag on the translation gizmo's arrows and squares to move the selected node(s) in 3D space. If you have a single node selected, you can hold the CTRL key before moving the gizmo to duplicate the selected node and add it to the railroad.
+
+### Scene Hierarchy <a name="hierarchy"></a>
+
+The scene hierarchy shows the railroad tracks that are currently loaded. Right-click on the `Track Configs` label at the top, and you will be able to add a new track to the scene. Any new tracks must have a unique name, as this initial name is used as the name of the track's `*.dat` file. You can also click on the `Show`/`Hide` buttons to show or hide a given track, and selecting a track will show its data in the Data Editor.
+
+### Data Editors <a name="data-editors"></a>
+
+The data editors show you the properties that you can edit on the currently selected railroad track and/or railroad node.
+
+Tracks have the following editable properties:
+
+* <b>Name</b>: The config name of the track, which other tracks can use to reference it.
+* <b>Braking Distance</b>: Not entirely sure; probably how many units the train needs to travel before it can start slowing down?
+* <b>Loops?</b>: Whether the track is a closed loop, i.e. the first node connects to the last node, or an open line segment.
+* <b>Stops at Stations?</b>: Whether AI-controlled trains should stop at stations while traveling on the track.
+
+Nodes have the following editable properties:
+
+* <b>Station Type</b>: Whether the node has a station on its left (`Left Side`), its right (`Right Side`), or does not represent a station (`None`).
+    * If `Station Type` is set to `Left Side` or `Right Side`, the `Station Name` property will be visible. This is the internal name of the station for audio queues.
+    * If `Station Type` is set to `None`, you will instead see the interface for setting up junctions - nodes that reference each other so that a train can move from one track to another. To set up a junction, click the `Choose Junction` button, and then click on a node in another railroad track. This will snap the two nodes together, linking them. To clear a junction, simply click the `Clear Junction` button on a junctioned node. <b>NOTE</b>: This system is a bit unstable at the moment.
+* <b>Is in a tunnel?</b>: Whether the node is inside of a tunnel. Purpose uncertain; may cause the train's audio to act as if it's in an enclosed space?
+* <b>Is curve?</b>: Whether the node forms a straight line with its neighbors or is a segment of a curve. If this is checked, selecting the node will display its curve handles for editing.
 
 ### Extra: Converting RDR1's Railroad <a name="rdr1-railroad"></a>
 
