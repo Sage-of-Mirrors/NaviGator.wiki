@@ -26,34 +26,34 @@ The Railroad Editor operates on individual files that must be extracted from `co
 Extract the following files into a new folder:
 
 ```
-common:/data/levels/rdr3/trains2.dat
 common:/data/levels/rdr3/trains1.dat
-common:/data/levels/rdr3/freight_nb1_inter.dat
-common:/data/levels/rdr3/minecart_Jam3_4.dat
+common:/data/levels/rdr3/trains2.dat
+common:/data/levels/rdr3/trains3.dat
 common:/data/levels/rdr3/trolley1.dat
 common:/data/levels/rdr3/trolley2.dat
-common:/data/levels/rdr3/rivers1.dat
-common:/data/levels/rdr3/trains3.dat
-common:/data/levels/rdr3/trains_intersection1_3.dat
-common:/data/levels/rdr3/trains_intersection1_ann.dat
-common:/data/levels/rdr3/trains_intersection1_app.dat
-common:/data/levels/rdr3/trains_intersection2_3.dat
-common:/data/levels/rdr3/trains_intersection2_ann.dat
-common:/data/levels/rdr3/trains_intersection3_cor.dat
-common:/data/levels/rdr3/trains_nb1.dat
-common:/data/levels/rdr3/trains_nb2.dat
-common:/data/levels/rdr3/trains_nb3.dat
-common:/data/levels/rdr3/trains_old_west01.dat
-common:/data/levels/rdr3/trains_old_west02.dat
-common:/data/levels/rdr3/trains_old_west03.dat
-common:/data/levels/rdr3/trains_old_west_intersection01.dat
-common:/data/levels/rdr3/trains_old_west_intersection02.dat
-common:/data/levels/rdr3/trains_rob3.dat
 common:/data/levels/rdr3/trolley3.dat
 common:/data/levels/rdr3/trolley4.dat
+common:/data/levels/rdr3/minecart_Jam3_4.dat
+common:/data/levels/rdr3/rivers1.dat
 common:/data/levels/rdr3/trolley_intersection2.dat
 common:/data/levels/rdr3/trolley_intersection3.dat
 common:/data/levels/rdr3/trolley_intersection5.dat
+common:/data/levels/rdr3/trains_nb1.dat
+common:/data/levels/rdr3/trains_nb2.dat
+common:/data/levels/rdr3/trains_nb3.dat
+common:/data/levels/rdr3/trains_rob3.dat
+common:/data/levels/rdr3/trains_intersection1_3.dat
+common:/data/levels/rdr3/trains_intersection2_3.dat
+common:/data/levels/rdr3/trains_intersection1_ann.dat
+common:/data/levels/rdr3/trains_intersection2_ann.dat
+common:/data/levels/rdr3/trains_intersection3_cor.dat
+common:/data/levels/rdr3/trains_intersection1_app.dat
+common:/data/levels/rdr3/trains_old_west03.dat
+common:/data/levels/rdr3/trains_old_west02.dat
+common:/data/levels/rdr3/trains_old_west01.dat
+common:/data/levels/rdr3/trains_old_west_intersection02.dat
+common:/data/levels/rdr3/trains_old_west_intersection01.dat
+common:/data/levels/rdr3/freight_nb1_inter.dat
 common:/data/levels/rdr3/traintracks.xml
 ```
 
@@ -77,6 +77,12 @@ The viewport allows you to interact with the loaded data in 3D. Basic controls a
 Hovering the mouse over a railroad node will cause it to turn orange; clicking on it will cause it turn red, and the translation gizmo will appear. If `Is curve?` is checked in the Node Data Editor, the left and right curve handles will also appear in pink on either side of the selected node.
 
 Click and drag on the translation gizmo's arrows and squares to move the selected node(s) in 3D space. If you have a single node selected, you can hold the CTRL key before moving the gizmo to duplicate the selected node and add it to the railroad.
+
+https://github.com/Sage-of-Mirrors/NaviGator/assets/6289769/911ff940-4aa1-4cec-bd8d-192b3563a807
+
+If you select a node's curve handles, you will be able to modify how the railroad's curve passes through that node. As with the node itself, click and drag on the translation gizmo. The default mode is "asymmetrical", moving only the selected handle. Hold the SHIFT key while using the translation gizmo to move both handles "symmetrically", i.e. at the same time.
+
+https://github.com/Sage-of-Mirrors/NaviGator/assets/6289769/e34c7e0d-596c-4cea-8901-080bbf3a9e37.mp4
 
 ### Scene Hierarchy <a name="hierarchy"></a>
 
