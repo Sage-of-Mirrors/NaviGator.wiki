@@ -86,7 +86,7 @@ https://github.com/Sage-of-Mirrors/NaviGator/assets/6289769/e34c7e0d-596c-4cea-8
 
 ### Scene Hierarchy <a name="hierarchy"></a>
 
-The scene hierarchy shows the railroad tracks that are currently loaded. Right-click on the `Track Configs` label at the top, and you will be able to add a new track to the scene. Any new tracks must have a unique name, as this initial name is used as the name of the track's `*.dat` file. You can also click on the `Show`/`Hide` buttons to show or hide a given track, and selecting a track will show its data in the Data Editor.
+The scene hierarchy shows the railroad tracks that are currently loaded. Right-click on the `Track Configs` label at the top, and you will be able to add a new track to the scene. Any new tracks must have a unique name, as this initial name is used as the name of the track's `*.dat` file. RDR2 has a hard cap of <b>50 railroad tracks per level</b>. `traintracks.xml` only defines 29 tracks by default, but the game may load others dynamically for certain missions; be careful if you are approaching the cap. You can also click on the `Show`/`Hide` buttons to show or hide a given track, and selecting a track will show its data in the Data Editor.
 
 ### Data Editors <a name="data-editors"></a>
 
