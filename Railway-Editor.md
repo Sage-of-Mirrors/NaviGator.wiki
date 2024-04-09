@@ -177,4 +177,34 @@ If you are adding any new `*.dat` files, you can simply add the `<StreamingFiles
 ```
 
 ### RedM <a name="redm"/>
-todo
+
+Custom railroads are currently limited to isolated loops of track in RedM. RedM does not have the ability to override the base-game tracks like LML does, which is necessary for junctions to work correctly. Please keep this in mind going forward.
+
+While it is not required, it is suggested that resources updating the railroad should follow this folder structure:
+
+```
+res_root
+|--data
+   |--traintracks.xml
+   |--[New *.dat files not in the base game]
+|--.fxmanifest
+```
+
+Inside your `.fxmanifest`, add your `traintracks.xml` and custom `*.dat` files to a `files` block:
+
+```
+files {
+    'path/to/traintracks.xml',
+    'path/to/new_track_1.dat',
+    'path/to/new_track_2.dat',
+    # etc.
+}
+```
+
+Afterwards, add a `data_file` statement:
+
+```
+data_file 'TRAINTRACK_FILE' 'path/to/traintracks.xml'
+```
+
+Your custom railroads will now be loaded when the resource is mounted.
