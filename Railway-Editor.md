@@ -190,6 +190,8 @@ res_root
 |--.fxmanifest
 ```
 
+Additionally, there is currently a bug where using dashes (`-`) in the directory structure will cause a crash. It is recommend that dashes be replaced with underscores (`_`) for train track resources.
+
 Inside your `.fxmanifest`, add your `traintracks.xml` and custom `*.dat` files to a `files` block:
 
 ```
